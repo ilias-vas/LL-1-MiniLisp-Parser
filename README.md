@@ -1,4 +1,4 @@
-# MiniLisp LL(1) Parser
+# MiniLisp LL(1) Parser - 41080 Theory of Computing Science Assignment 2
 
 Small table-driven LL(1) parser for a left-factored MiniLisp grammar. Includes UTF-8 aware lexer, JSON-style parse tree output, and gtest tests.
 
